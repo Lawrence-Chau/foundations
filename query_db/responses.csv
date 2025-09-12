@@ -5,6 +5,28 @@ timestamp,type,satisfaction,failed,date_failed
 7/25/2025 10:20:19,Medtronic MiniMed (600/700 series),3,Yes,7/23/2025
 7/25/2025 10:20:28,Omnipod 5,3,Yes,7/17/2025
 8/7/2025 13:20:05,Medtronic MiniMed (600/700 series),4,Yes,8/15/2025
+9/4/2025 22:27:46,Omnipod DASH,4,No,NA
+9/4/2025 22:28:15,Tandem t:slim X2,1,No,NA
+9/4/2025 22:28:58,Omnipod 5,4,No,NA
+9/12/2025 11:47:26,Medtronic MiniMed (600/700 series),5,Yes,9/12/2025
+9/12/2025 11:47:35,Medtronic MiniMed (600/700 series),3,Yes,9/10/2025
+9/12/2025 11:47:45,Medtronic MiniMed (600/700 series),4,Yes,5/30/2015
+9/12/2025 11:47:49,Medtronic MiniMed (600/700 series),1,Yes,9/1/2025
+9/12/2025 11:48:06,Medtronic MiniMed (600/700 series),4,Yes,9/1/2025
+9/12/2025 11:48:15,Medtronic MiniMed (600/700 series),3,Yes,9/5/2025
+9/12/2025 11:48:29,Medtronic MiniMed (600/700 series),4,Yes,NA
+9/12/2025 11:49:02,Medtronic MiniMed (600/700 series),3,No,NA
+9/12/2025 11:49:08,Omnipod 5,4,Yes,9/1/2025
+9/12/2025 11:49:58,Tandem t:slim X2,5,Yes,9/11/2025
+9/12/2025 11:51:17,Medtronic MiniMed (600/700 series),5,No,NA
+9/12/2025 11:52:22,Omnipod DASH,3,Yes,8/11/2025
+9/12/2025 11:53:03,Omnipod 5,3,No,NA
+9/12/2025 11:53:15,Medtronic MiniMed (600/700 series),5,Yes,9/12/2025
+9/12/2025 11:54:23,Omnipod 5,3,Yes,9/8/2025
+9/12/2025 11:54:33,Medtronic MiniMed (600/700 series),4,No,NA
+9/12/2025 11:56:32,Medtronic MiniMed (600/700 series),3,No,NA
+9/12/2025 12:08:45,Omnipod 5,3,No,NA
+9/12/2025 12:10:26,Tandem t:slim X2,5,No,NA
 7/25/2025 10:21:00,Tandem t:slim X2,4,No,NA
 7/25/2025 10:21:00,Omnipod DASH,1,No,NA
 7/25/2025 10:21:00,Omnipod DASH,2,Yes,7/16/2025
